@@ -1,0 +1,7 @@
+# Python 3.10–3.12 recommended. Install into a virtual environment.
+Flask>=3.0,<4
+numpy>=1.26,<3
+opencv-contrib-python>=4.8,<5
+mediapipe>=0.10.14,<0.11
+PyAutoGUI>=0.9.54,<1
+Pillow>=10,<13
